@@ -59,7 +59,7 @@
     "terser-webpack-plugin": "^2.3.2",
     "url-loader": "1.1.1",
     "webpack": "^4.41.5",
-    "webpack-dev-server": "^3.9.0",
+    "webpack-dev-server": "^6.2.1",
     "webpack-manifest-plugin": "2.0.4",
     "workbox-webpack-plugin": "3.6.3"
   },
